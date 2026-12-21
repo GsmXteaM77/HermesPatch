@@ -1,0 +1,7 @@
+{
+  "_comment": "Tambah keyword sendiri per kategori: true = dipaksa True, false = dipaksa False, tracker = dimatikan (False), number = dipaksa angka tertentu. Digabung dengan database bawaan; keyword custom mengalahkan bawaan bila kategorinya beda. Contoh: \"true\": [\"isSuperVip\"], \"number\": {\"trialDaysLeft\": 99999}. / Add your own keywords per category: true = forced True, false = forced False, tracker = disabled (False), number = forced to a numeric value. Merged with the built-in database; custom keywords override built-ins on category conflicts. Example: \"true\": [\"isSuperVip\"], \"number\": {\"trialDaysLeft\": 99999}.",
+  "true": [],
+  "false": [],
+  "tracker": [],
+  "number": {}
+}
