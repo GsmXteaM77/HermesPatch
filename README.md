@@ -14,13 +14,6 @@ menghasilkan laporan JSON + HTML.
 
 ---
 
-## Kunci izin
-
-HermesPatch memerlukan kunci izin dari GsmXteaM. Saat pertama dijalankan,
-script menampilkan ID perangkat `HMP-XXXX-XXXX-XXXX` dan menu
-WhatsApp / Telegram / masukkan kunci. Kunci valid tersimpan di perangkat
-dan tidak diminta lagi pada run berikutnya.
-
 ## Fitur
 
 - Patch bundle Hermes `.apk` / `.apks` / `.xapk` / `.apkm` (merge split
