@@ -2,10 +2,6 @@
 
 ## v4.3
 
-- Rilis final terobfuscate.
-
-## v4.0
-
 - Final sebelum keygen: audit menyeluruh, patch bundle Hermes
   `.apk`/`.apks`/`.xapk`/`.apkm`, bahasa ID/EN, verifikasi re-disassemble,
   laporan JSON + HTML, keyword custom + preset RE, scan keyword, patch
