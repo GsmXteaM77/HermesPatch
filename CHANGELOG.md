@@ -2,7 +2,7 @@
 
 ## v4.3
 
-- Rilis final terobfuscate, terbukti di Samsung SM-X115.
+- Rilis final terobfuscate.
 
 ## v4.0
 

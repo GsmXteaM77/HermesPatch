@@ -9,7 +9,7 @@ database bawaan + `keywords.json` custom, setiap patch diverifikasi dengan
 re-disassemble, file asli tidak pernah ditimpa, dan setiap proses
 menghasilkan laporan JSON + HTML.
 
-> **Rilis final v4.3.** Terbukti di perangkat nyata Samsung SM-X115.
+> **Rilis final v4.3.**
 > Riwayat versi ada di [CHANGELOG.md](CHANGELOG.md#v43).
 
 ---
