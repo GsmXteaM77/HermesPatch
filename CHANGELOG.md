@@ -2,7 +2,7 @@
 
 ## v4.3
 
-- Final sebelum keygen: audit menyeluruh, patch bundle Hermes
+- Audit menyeluruh, patch bundle Hermes
   `.apk`/`.apks`/`.xapk`/`.apkm`, bahasa ID/EN, verifikasi re-disassemble,
   laporan JSON + HTML, keyword custom + preset RE, scan keyword, patch
   string/URL endpoint, deteksi pengunci server-side, tanda tangan otomatis
