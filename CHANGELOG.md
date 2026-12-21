@@ -2,11 +2,6 @@
 
 ## v4.3
 
-- Menu kunci izin berwarna keren (gradasi cyan→ungu→pink) tanpa jejak
-  riwayat: layar + scrollback dibersihkan di setiap transisi menu kunci.
-- Keygen generator persis pola WiFuX: kunci izin offline per perangkat
-  `HMP-XXXX-XXXX-XXXX`, verifikasi RSA-2048, kunci tersimpan persisten,
-  dashboard menampilkan status lisensi.
 - Rilis final terobfuscate, terbukti di Samsung SM-X115.
 
 ## v4.0
