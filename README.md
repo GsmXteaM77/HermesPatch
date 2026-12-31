@@ -47,5 +47,5 @@ Landing page: https://gsmxteam77.github.io/HermesPatch/
 
 ---
 
-KernelSU Samsung terbaru: `samsung-v2.15` —
+KernelSU Samsung terbaru: `samsung-v2.17` —
 https://github.com/GsmXteaM77/KernelSU/releases
